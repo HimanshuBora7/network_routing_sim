@@ -2,7 +2,6 @@
 
 This is a GUI-based interactive tool, built with Java Swing, designed to help users visualize and understand network routing algorithms. You can build custom network topologies, run routing algorithms, and inspect the resulting routing tables in real-time.
 
-*(Please replace the above with a screenshot of your running application)*
 
 ## Features
 
